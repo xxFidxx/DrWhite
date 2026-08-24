@@ -29,4 +29,4 @@ The app is designed to communicate with a FastAPI + SQL backend for account auth
 > **Note:** The live backend server is currently offline. The frontend will gracefully fall back to local offline storage and online Gist categories for gameplay. The backend container image is hosted at `ghcr.io/xxfidxx/fid-repo:v1.0`.
 
 
-*Created with by [xxFidxx](https://github.com/xxFidxx)*
+*Created by [xxFidxx](https://github.com/xxFidxx)*
